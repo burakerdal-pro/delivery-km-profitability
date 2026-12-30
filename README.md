@@ -33,7 +33,7 @@ python analysis.py               # analizi çalıştırır, output/ klasörüne 
 - km ile km başına kâr arasında negatif korelasyon (-0.81): uzun rotalar km başına daha az kazandırıyor.
 - kg/km ile km başına kâr arasında güçlü pozitif korelasyon (0.96): araç doluluğu / yoğunluğu kârlılığı belirliyor.
 
-![grafik](km_karlilik.png)
+![grafik](output/km_karlilik.png)
 
 ## Kullanılan teknolojiler
 Python, pandas, matplotlib, (gerçek projede: Power BI, Power Query, SQL Server)

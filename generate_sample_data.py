@@ -5,8 +5,12 @@ Gerçek projede iki kaynak vardı:
   2) Satış (ERP/SQL Server) veritabanı -> günlük kg, ciro, maliyet
 Burada aynı yapıyı taklit eden iki CSV üretilir.
 """
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+
+Path("data").mkdir(exist_ok=True)
 
 rng = np.random.default_rng(42)
 vehicles = {"34-AAA-01": "Avrupa Yakası", "34-AAA-02": "Anadolu Yakası",

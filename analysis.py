@@ -3,6 +3,9 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+Path("output").mkdir(exist_ok=True)
 
 YAKIT_VE_ARAC_MALIYETI_TL_KM = 9.5   # varsayım: yakıt + bakım + amortisman
 
